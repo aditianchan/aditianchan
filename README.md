@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aditi</h1>
-<h3 align="center">Android app developer</h3>
+<h3 align="center">Software Develope</h3>
 
 - 📫 How to reach me **aditianchan359@gmail.com**
 
